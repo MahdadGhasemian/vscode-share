@@ -1,0 +1,87 @@
+{
+  "workbench.colorTheme": "Default Dark+",
+  "[vue]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "json.maxItemsComputed": 10000,
+  "[html]": {
+    "editor.defaultFormatter": "vscode.html-language-features"
+  },
+  "[solidity]": {
+    "editor.defaultFormatter": "NomicFoundation.hardhat-solidity"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact"
+  },
+  "emmet.triggerExpansionOnTab": true,
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "git.confirmSync": false,
+  "[rust]": {
+    "editor.defaultFormatter": "rust-lang.rust"
+  },
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[markdown]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[dockercompose]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "redhat.telemetry.enabled": true,
+  "[yaml]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[gohtml]": {},
+  "[python]": {
+    "editor.formatOnType": true
+  },
+  "git.enableSmartCommit": true,
+  "solidity.telemetry": false,
+  "diffEditor.ignoreTrimWhitespace": false,
+  "files.associations": {
+    "*.html": "html"
+  },
+  "[handlebars]": {
+    "editor.defaultFormatter": "vscode.html-language-features"
+  },
+  "explorer.confirmPasteNative": false,
+  "prisma.showPrismaDataPlatformNotification": false,
+  "remote.SSH.remotePlatform": {
+    "*.gitpod.io": "linux"
+  },
+  "security.workspace.trust.untrustedFiles": "open",
+  "gitlab.duoCodeSuggestions.enabled": false,
+  "editor.largeFileOptimizations": false,
+  "[mdx]": {
+    "editor.defaultFormatter": "unifiedjs.vscode-mdx"
+  },
+  "gitlab.duoChat.enabled": false,
+  "gitlab.duo.enabledWithoutGitlabProject": false,
+  "workbench.settings.applyToAllProfiles": [
+    "gitlab.duoCodeSuggestions.enabled"
+  ],
+  "workbench.editor.enablePreview": false,
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "[github-actions-workflow]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "docker.extension.enableComposeLanguageServer": false
+}
